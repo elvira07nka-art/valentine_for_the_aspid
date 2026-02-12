@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title> Спидозникам </title>
+</head>
+
+<style>
+body{
+background: pink;
+font-family: 'Arial', sans-serif;
+text-align: center;
+margin: 0;
+padding: 0;
+}
+
+.question {
+width: 350px;             
+margin: 50px auto 0 auto;  
+padding: 20px;
+background: #fff0f5;
+border: 2px solid #ff64b4;
+border-radius: 20px;
+text-align: center;
+box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+}
+
+.question img{
+width: 300px;
+max-width: 100%;
+height: auto;
+borger-radius: 15px;
+}
+
+button {
+padding: 10px 20px;
+margin: 10px;
+font-size: 16px;
+border: 2px solid #ff1493;
+border-radius: 10px;
+background: #ff69b4;
+color: white;
+cursor: pointer;
+transition: 0.3s;
+}
+
+button:hover {
+background: #ff1493;
+transform: scale(1.1);
+}
+
+.valentine {
+display: none;
+margin-top: 50px;
+padding: 20px;
+background: #fff0f5;
+border: 2px solid #ff69b4;
+border-radius: 20px;
+display: inline-block;
+box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+opacity: 0;
+transition: opacity 0.5s;
+}
+
+.valentine img{
+width: 300px;
+border-radius: 20px;
+}
+
+
+</style>
+
+<body>
+
+<div class="question">
+<img src="9f513ebfa7a0fbcaae22d305796dc77a.gif">
+<p> Открыть валентинку? 🐍 </p>
+<button onclick="openValentine();openSelector()"> YES </button>
+<button id="noButton"> NO </button>
+</div>
+
+<div class="valentine">
+<img src="bf4ffd5ed67a0408279938b52add1777.gif">
+<p> С ДНЁМ СВЯТОГО ВАЛЕНТИНА, ПОЗОРНИКИ ЛЮБИМЫЕ </p>
+</div>
+
+<script>
+function openValentine(){
+let valentine = document.querySelector('.valentine');
+valentine.style.display = 'inline-block';
+setTimeout(() =>{
+valentine.style.opacity = '1';
+}, 10);
+}
+function openSelector(){
+document.querySelector('.question').style.display = 'none';
+}
+
+let noButton=document.getElementById("noButton");
+noButton.addEventListener("mouseover",moveButton);
+function moveButton(){
+let x = Math.floor(Math.random()*80);
+let y = Math.floor(Math.random()*80);
+noButton.style.position = "absolute";
+noButton.style.left = x + "%";
+noButton.style.top = y + "%";
+}
+</script>
+</body>
+</html>
